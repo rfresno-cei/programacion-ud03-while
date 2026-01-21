@@ -1,3 +1,4 @@
+import java.util.Random;
 import java.util.Scanner;
 
 public class Main {
@@ -50,11 +51,29 @@ public class Main {
     }
 
     public static void ejercicio6() {
-        System.out.println("Próximamente");
+        int aleatorio = new Random().nextInt(10) + 1;
+        boolean acertado;
+        Scanner sc = new Scanner(System.in);
+        while (!acertado) {
+            System.out.println("Introduce número");
+            int num = sc.nextInt();
+            if (num == aleatorio) {
+                acertado = true;
+                System.out.println("Correcto");
+            } else {
+                System.out.println("Incorrecto");
+            }
+        }
     }
 
     public static void ejercicio7() {
-        System.out.println("Próximamente");
+        int i = 1;
+        while (i <= 50) {
+            if (i % 3 == 0) {
+                System.out.println(i);
+            }
+            i++;
+        }
     }
 
     public static void ejercicio8() {
